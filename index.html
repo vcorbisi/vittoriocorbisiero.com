@@ -15,6 +15,9 @@ main{position:relative;isolation:isolate;min-height:100vh;min-height:100svh;over
 .center{position:relative;display:flex;flex-direction:column;align-items:center;gap:30px;width:100%;max-width:620px}
 .logo{position:relative;overflow:hidden;display:block;width:100%;max-width:500px;line-height:0;-webkit-mask-image:url(vc-logo-gold.png);mask-image:url(vc-logo-gold.png);-webkit-mask-size:100% 100%;mask-size:100% 100%}
 .logo img{display:block;width:100%;height:auto}
+.lw{position:relative;width:100%;max-width:500px;container-type:inline-size}
+.lw .logo{max-width:none}
+.tm{position:absolute;left:71.5%;top:65.5%;font-family:'Times New Roman',serif;font-size:2.2cqw;line-height:1;color:#e9cc7e;pointer-events:none}
 .shine{position:absolute;inset:0;width:46%;background:linear-gradient(90deg,rgba(255,250,228,0) 0%,rgba(255,250,228,.35) 35%,rgba(255,252,238,.85) 50%,rgba(255,250,228,.35) 65%,rgba(255,250,228,0) 100%);animation:vcshine 7s ease-in-out infinite;pointer-events:none}
 @keyframes vcshine{0%,62%{transform:translateX(-130%) skewX(-18deg)}100%{transform:translateX(230%) skewX(-18deg)}}
 .tag{margin:-10px 0 0;display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:14px 22px;font-size:15px;letter-spacing:.38em;text-align:center;color:#e9cc7e}
@@ -50,7 +53,7 @@ footer a{color:#c9a14a}
 <div class="grooves" aria-hidden="true"></div>
 <div aria-hidden="true" style="height:4px"></div>
 <div class="center">
-<h1 class="logo" style="margin:0"><img src="vc-logo-gold.png" alt="VC – Vittorio Corbisiero" width="1240" height="877"><span class="shine" aria-hidden="true"></span></h1>
+<div class="lw"><h1 class="logo" style="margin:0"><img src="vc-logo-gold.png" alt="VC – Vittorio Corbisiero" width="1240" height="877"><span class="shine" aria-hidden="true"></span></h1><span class="tm" aria-hidden="true">™</span></div>
 <p class="tag"><span>PRODUCTION</span><span class="dot" aria-hidden="true">·</span><span>MANAGEMENT</span><span class="dot" aria-hidden="true">·</span><span>PUBLISHING</span></p>
 <div class="rule" aria-hidden="true"></div>
 <div class="contact"><a class="mail" href="mailto:info@vittoriocorbisiero.com">info@vittoriocorbisiero.com</a><button class="copy" type="button" title="Copy address" aria-label="Copy email address"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="1.5"/><path d="M5 15V5.5A1.5 1.5 0 0 1 6.5 4H15"/></svg></button><span class="copied" role="status" aria-live="polite">COPIED</span></div>
