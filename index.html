@@ -42,7 +42,7 @@ footer a{color:#c9a14a}
 .beam.r{right:-180px;transform:rotate(var(--rest));animation:vcsweepR 4.2s cubic-bezier(.45,.05,.25,1) both,vcbeamR 12s ease-in-out 4.2s infinite,vcfade 8s ease-in-out 30s forwards}
 @keyframes vcsweepL{0%{transform:rotate(calc(var(--s0)*-1));opacity:0}15%{opacity:1}50%{transform:rotate(calc(var(--peak)*-1))}100%{transform:rotate(calc(var(--rest)*-1));opacity:1}}
 @keyframes vcsweepR{0%{transform:rotate(var(--s0));opacity:0}15%{opacity:1}50%{transform:rotate(var(--peak))}100%{transform:rotate(var(--rest));opacity:1}}
-@keyframes vcfade{from{opacity:1}to{opacity:.18}}
+@keyframes vcfade{from{opacity:1}to{opacity:.6}}
 @keyframes vcbeamL{0%,100%{transform:rotate(calc(var(--rest)*-1))}50%{transform:rotate(calc(var(--swing)*-1))}}
 @keyframes vcbeamR{0%,100%{transform:rotate(var(--rest))}50%{transform:rotate(var(--swing))}}
 @media (min-width:900px) and (orientation:landscape){.beam{width:640px;height:1600px;--s0:82deg;--peak:-6deg;--rest:48deg;--swing:30deg}.beam.l{left:calc(50% - 740px)}.beam.r{right:calc(50% - 740px)}}
